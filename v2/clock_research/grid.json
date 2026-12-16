@@ -1,0 +1,142 @@
+{
+  "rules": [
+    {
+      "family": "clock",
+      "spec": 0,
+      "hours": 1,
+      "key": "clock-0-1h",
+      "side": -1,
+      "hypothesis": "大额负费结算后首根转弱，持有多头的收款者可能退出"
+    },
+    {
+      "family": "clock",
+      "spec": 0,
+      "hours": 3,
+      "key": "clock-0-3h",
+      "side": -1,
+      "hypothesis": "大额负费结算后首根转弱，持有多头的收款者可能退出"
+    },
+    {
+      "family": "clock",
+      "spec": 1,
+      "hours": 1,
+      "key": "clock-1-1h",
+      "side": -1,
+      "hypothesis": "负费结算时过去一小时仍相对走强，检验拥挤上涨结束后的回吐"
+    },
+    {
+      "family": "clock",
+      "spec": 1,
+      "hours": 3,
+      "key": "clock-1-3h",
+      "side": -1,
+      "hypothesis": "负费结算时过去一小时仍相对走强，检验拥挤上涨结束后的回吐"
+    },
+    {
+      "family": "clock",
+      "spec": 2,
+      "hours": 4,
+      "key": "clock-2-4h",
+      "side": -1,
+      "hypothesis": "普通结算后前高失守，检验高波动币在换仓后的弱势延续"
+    },
+    {
+      "family": "clock",
+      "spec": 2,
+      "hours": 12,
+      "key": "clock-2-12h",
+      "side": -1,
+      "hypothesis": "普通结算后前高失守，检验高波动币在换仓后的弱势延续"
+    },
+    {
+      "family": "clock",
+      "spec": 3,
+      "hours": 4,
+      "key": "clock-3-4h",
+      "side": -1,
+      "hypothesis": "结算后首十五分钟明显下跌，检验换仓后抛压延续"
+    },
+    {
+      "family": "clock",
+      "spec": 3,
+      "hours": 12,
+      "key": "clock-3-12h",
+      "side": -1,
+      "hypothesis": "结算后首十五分钟明显下跌，检验换仓后抛压延续"
+    },
+    {
+      "family": "clock",
+      "spec": 4,
+      "hours": 1,
+      "key": "clock-4-1h",
+      "side": 1,
+      "hypothesis": "大额负费结算后仍强势，检验空头回补带来的短时延续"
+    },
+    {
+      "family": "clock",
+      "spec": 4,
+      "hours": 3,
+      "key": "clock-4-3h",
+      "side": 1,
+      "hypothesis": "大额负费结算后仍强势，检验空头回补带来的短时延续"
+    },
+    {
+      "family": "clock",
+      "spec": 5,
+      "hours": 1,
+      "key": "clock-5-1h",
+      "side": 1,
+      "hypothesis": "标准结算时刻前半小时，检验历史负费且已回撤币种的回补"
+    },
+    {
+      "family": "clock",
+      "spec": 5,
+      "hours": 3,
+      "key": "clock-5-3h",
+      "side": 1,
+      "hypothesis": "标准结算时刻前半小时，检验历史负费且已回撤币种的回补"
+    },
+    {
+      "family": "clock",
+      "spec": 6,
+      "hours": 8,
+      "key": "clock-6-8h",
+      "side": -1,
+      "hypothesis": "UTC 换日时高位明显回撤，检验日线换仓后的退潮延续"
+    },
+    {
+      "family": "clock",
+      "spec": 6,
+      "hours": 24,
+      "key": "clock-6-24h",
+      "side": -1,
+      "hypothesis": "UTC 换日时高位明显回撤，检验日线换仓后的退潮延续"
+    },
+    {
+      "family": "clock",
+      "spec": 7,
+      "hours": 8,
+      "key": "clock-7-8h",
+      "side": -1,
+      "hypothesis": "UTC 16 时换仓窗口，检验日内强势币从高点脱离后的反转"
+    },
+    {
+      "family": "clock",
+      "spec": 7,
+      "hours": 24,
+      "key": "clock-7-24h",
+      "side": -1,
+      "hypothesis": "UTC 16 时换仓窗口，检验日内强势币从高点脱离后的反转"
+    }
+  ],
+  "source": "5b0f2d1739c5c3286c39844f787b0244f0538b351689f740bd4b5e898f040201",
+  "windows": [
+    "init",
+    "train"
+  ],
+  "ledger": "1173f0507bc02d8870cece07a4187cd0f3da6fba47e7e89e56b7bad5d3f46d08",
+  "events": {
+    "init": "08be4a1a86e1c8cbd68530085599cf678d9e0a57cca193c672caed47058b026a",
+    "train": "bb8177dad06f55354449ec416fa03d8c30f2e322513fcf96be602de30e7cdd75"
+  }
+}

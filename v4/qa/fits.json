@@ -1,0 +1,74 @@
+[
+  {
+    "fold": "jan22",
+    "feature_count": 79,
+    "training": 46912,
+    "incomplete_labels": 135,
+    "embargo_bars": 291,
+    "calibration": 5918,
+    "scored": 13412
+  },
+  {
+    "fold": "jul22",
+    "feature_count": 79,
+    "training": 57942,
+    "incomplete_labels": 135,
+    "embargo_bars": 295,
+    "calibration": 8698,
+    "scored": 5623
+  },
+  {
+    "fold": "jan23",
+    "feature_count": 79,
+    "training": 69587,
+    "incomplete_labels": 237,
+    "embargo_bars": 290,
+    "calibration": 2611,
+    "scored": 7330
+  },
+  {
+    "fold": "jul23",
+    "feature_count": 79,
+    "training": 78153,
+    "incomplete_labels": 261,
+    "embargo_bars": 308,
+    "calibration": 1404,
+    "scored": 9776
+  },
+  {
+    "fold": "jan24",
+    "feature_count": 79,
+    "training": 83154,
+    "incomplete_labels": 288,
+    "embargo_bars": 295,
+    "calibration": 6017,
+    "scored": 21519
+  },
+  {
+    "fold": "jul25",
+    "feature_count": 79,
+    "training": 42269,
+    "incomplete_labels": 250,
+    "embargo_bars": 288,
+    "calibration": 8776,
+    "scored": 16812
+  },
+  {
+    "fold": "oct25",
+    "feature_count": 79,
+    "training": 57487,
+    "incomplete_labels": 257,
+    "embargo_bars": 288,
+    "calibration": 10538,
+    "scored": 25810
+  },
+  {
+    "fold": "frozen",
+    "feature_count": 79,
+    "training": 78545,
+    "incomplete_labels": 459,
+    "embargo_bars": 288,
+    "calibration": 14788,
+    "scored": 64192
+  }
+]

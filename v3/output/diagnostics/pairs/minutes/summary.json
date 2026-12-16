@@ -1,0 +1,14 @@
+{
+  "orders": 10728,
+  "affected": 156,
+  "archives": 25,
+  "unavailable": 0,
+  "syms": 7,
+  "windows": 136,
+  "ok": 136,
+  "missing_minutes": 0,
+  "relative_tolerance": 2e-06,
+  "worst_base": 5.2738634681581686e-08,
+  "known_late": 0,
+  "worst_late": null
+}

@@ -1,0 +1,22 @@
+{
+  "monthly_bars": 62444167,
+  "new_daily_bars": 91584,
+  "total_bars": 62535751,
+  "active_bars": 60441841,
+  "funding_archives": 701965,
+  "funding_api": 4216,
+  "all_funding": 706181,
+  "unresolved_internal_bars": 1797,
+  "unmatched_funding": 1978,
+  "zero_only": 221,
+  "has_activity": 7042,
+  "active_no_funding": 1,
+  "archives": 14494,
+  "archive_bytes": 2311633568,
+  "symbols": 304,
+  "active_symbols": 304,
+  "contract_months": 7279,
+  "daily_candidates": 326,
+  "days_with_repairs": 318,
+  "verified_overlap_bars": 507
+}

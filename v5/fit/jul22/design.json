@@ -1,0 +1,220 @@
+{
+  "fold": "jul22",
+  "source": "history",
+  "window": "external",
+  "first": -210528,
+  "last": -157536,
+  "split": -227808,
+  "last_label": -228103,
+  "training": 56991,
+  "incomplete": 131,
+  "cols": [
+    "amount",
+    "run",
+    "age_launch",
+    "body",
+    "wick",
+    "last_rate",
+    "fee_age",
+    "stage_0",
+    "stage_1",
+    "stage_2",
+    "stage_3",
+    "trend",
+    "resid",
+    "detrended_r1h",
+    "beta",
+    "r1",
+    "r3",
+    "r6",
+    "mkt6",
+    "ex6",
+    "r12",
+    "mkt12",
+    "ex12",
+    "r36",
+    "r72",
+    "mkt72",
+    "ex72",
+    "r144",
+    "r288",
+    "mkt288",
+    "ex288",
+    "depth",
+    "recent_high",
+    "low_age",
+    "prior_range",
+    "break_size",
+    "squeeze",
+    "span6",
+    "draw6",
+    "clv6",
+    "vol6",
+    "log_q6",
+    "eff6",
+    "span12",
+    "draw12",
+    "clv12",
+    "vol12",
+    "log_q12",
+    "eff12",
+    "span48",
+    "draw48",
+    "clv48",
+    "vol48",
+    "log_q48",
+    "eff48",
+    "span288",
+    "draw288",
+    "clv288",
+    "vol288",
+    "log_q288",
+    "eff288",
+    "burst3",
+    "burst12",
+    "burst48",
+    "vw_dev",
+    "semivol",
+    "in_run",
+    "rate_sum",
+    "rate_n",
+    "buy1",
+    "buy3",
+    "buy6",
+    "buy12",
+    "buy48",
+    "flow_shift",
+    "ticket",
+    "trade_burst",
+    "candle_phase_sin",
+    "candle_phase_cos",
+    "stage_4",
+    "up_run",
+    "persistence",
+    "activity",
+    "hhi",
+    "drift",
+    "absorb",
+    "pressure",
+    "ret_per_flow",
+    "size_grow",
+    "arrival",
+    "recovery",
+    "up_share"
+  ],
+  "models": {
+    "v": {
+      "n": 56991,
+      "positive": 3803
+    },
+    "d": {
+      "n": 3803,
+      "positive": 2763
+    },
+    "q": {
+      "n": 56991,
+      "positive": 2763
+    },
+    "u": {
+      "n": 2763,
+      "positive": 283
+    },
+    "l": {
+      "n": 1040,
+      "positive": 6,
+      "constant": 0.006243996157540826
+    },
+    "s": {
+      "n": 2763,
+      "positive": 2732
+    },
+    "b": {
+      "n": 54228,
+      "positive": 6030
+    },
+    "rv": {
+      "n": 56991,
+      "positive": 2713
+    },
+    "rd": {
+      "n": 2713,
+      "positive": 2209
+    }
+  },
+  "thresholds": {
+    "Direct": {
+      "calibration": 8111,
+      "eligible": 8111,
+      "floor": null,
+      "cut": 0.10558385031541974
+    },
+    "Split": {
+      "calibration": 8111,
+      "eligible": 4056,
+      "floor": 0.04806521477240511,
+      "cut": 0.13230666401949334
+    },
+    "Early": {
+      "calibration": 2963,
+      "eligible": 1482,
+      "floor": 0.02623275187303306,
+      "cut": 0.03971595631762911
+    },
+    "Confirm": {
+      "calibration": 5148,
+      "eligible": 2574,
+      "floor": 0.06758617551256113,
+      "cut": 0.2053135807989364
+    },
+    "Probe": {
+      "calibration": 2638,
+      "eligible": 1319,
+      "floor": 0.02817186905250669,
+      "cut": 0.04109080203006841
+    },
+    "Press": {
+      "calibration": 325,
+      "eligible": 163,
+      "floor": 0.014449618711746113,
+      "cut": 0.022308843433577908
+    },
+    "Large": {
+      "calibration": 8111,
+      "eligible": 4056,
+      "floor": 0.04806521477240511,
+      "cut": 0.013679244964238692
+    },
+    "Upside": {
+      "calibration": 8111,
+      "eligible": 4056,
+      "floor": 0.04806521477240511,
+      "cut": 0.03170531464720699
+    },
+    "Survive": {
+      "calibration": 8111,
+      "eligible": 4056,
+      "floor": 0.04806521477240511,
+      "cut": 0.006804082978228274
+    },
+    "Relative": {
+      "calibration": 8111,
+      "eligible": 4056,
+      "floor": 0.032186832716321084,
+      "cut": 0.060847036497712476
+    },
+    "Temporal": {
+      "calibration": 8111,
+      "eligible": 4056,
+      "floor": 0.04443010687828064,
+      "cut": 0.1568296253681183
+    },
+    "Mix": {
+      "calibration": 8111,
+      "eligible": 4056,
+      "floor": 0.046960964116625065,
+      "cut": 0.13929103588436503
+    }
+  },
+  "n_cal": 8111,
+  "n_predict": 11064
+}

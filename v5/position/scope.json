@@ -1,0 +1,17 @@
+{
+  "events_sha256": "5cf59e3f8c8fa2d7739aadfed90e04a004a23697bc530a99a45fafc09f38675c",
+  "days_sha256": "898f070c1f4c6b4472ecbddacc7bb1b52077e0c86a3cec91759232ad97a40299",
+  "rows": 30321,
+  "jobs": 17009,
+  "sources": {
+    "before_archive": 2283,
+    "empty_directory": 1,
+    "v5": 12871,
+    "v3": 1790,
+    "v3_4h": 64
+  },
+  "v3_manifests": {
+    "manifest.csv": "4f1fa609502796ed7a1ed21d3cd4bec0a55de9213d475958ec4ce7ef4d3c9f7a",
+    "manifest4h.csv": "97b1fe6c1c32e62b230df0c9a7634a9366b722fe1b17cab962c75598b14a1735"
+  }
+}

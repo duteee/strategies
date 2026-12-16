@@ -1,0 +1,78 @@
+{
+  "init": {
+    "v2_event_count_with_case": 514066,
+    "v3_universe_count": 113292,
+    "symbols": 346,
+    "midnight_decision_in_v3": 349,
+    "adjacent_settlement_hours": {
+      "1": 0,
+      "2": 0,
+      "4": 137327,
+      "8": 92071
+    },
+    "adjacent_settlements_over_9h": 0,
+    "same_bar_rate_events": 8788,
+    "settlements": 229744,
+    "settlements_off_hour": 0,
+    "settlements_no_positive_mark": 780,
+    "possible_one_skipped_1h": 0,
+    "possible_one_skipped_4h": 0
+  },
+  "train": {
+    "v2_event_count_with_case": 774242,
+    "v3_universe_count": 218572,
+    "symbols": 440,
+    "midnight_decision_in_v3": 649,
+    "adjacent_settlement_hours": {
+      "1": 12091,
+      "2": 3000,
+      "4": 247716,
+      "8": 82306
+    },
+    "adjacent_settlements_over_9h": 0,
+    "same_bar_rate_events": 16511,
+    "settlements": 345223,
+    "settlements_off_hour": 0,
+    "settlements_no_positive_mark": 173,
+    "possible_one_skipped_1h": 0,
+    "possible_one_skipped_4h": 0
+  },
+  "valid": {
+    "v2_event_count_with_case": 1084815,
+    "v3_universe_count": 432341,
+    "symbols": 555,
+    "midnight_decision_in_v3": 1337,
+    "adjacent_settlement_hours": {
+      "1": 45975,
+      "2": 220,
+      "4": 372801,
+      "8": 77394
+    },
+    "adjacent_settlements_over_9h": 0,
+    "same_bar_rate_events": 28659,
+    "settlements": 496523,
+    "settlements_off_hour": 0,
+    "settlements_no_positive_mark": 63,
+    "possible_one_skipped_1h": 0,
+    "possible_one_skipped_4h": 0
+  },
+  "test": {
+    "v2_event_count_with_case": 1671482,
+    "v3_universe_count": 676140,
+    "symbols": 584,
+    "midnight_decision_in_v3": 1681,
+    "adjacent_settlement_hours": {
+      "1": 27114,
+      "2": 51,
+      "4": 837293,
+      "8": 116711
+    },
+    "adjacent_settlements_over_9h": 0,
+    "same_bar_rate_events": 43207,
+    "settlements": 981284,
+    "settlements_off_hour": 0,
+    "settlements_no_positive_mark": 11,
+    "possible_one_skipped_1h": 0,
+    "possible_one_skipped_4h": 387
+  }
+}

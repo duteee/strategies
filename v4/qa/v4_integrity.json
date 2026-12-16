@@ -1,0 +1,51 @@
+{
+  "locks": {
+    "protocol": {
+      "sha256": "dd282140192e5a797029c185fd70439f81cc703f7c49639e138cb50a82bbc2e0",
+      "count": 1,
+      "mismatches": []
+    },
+    "diagnostic_plan": {
+      "sha256": "67dda8b5633ad2380a52493b09b802868dbadde4fe4a03070af49f54bbf472b9",
+      "count": 1,
+      "mismatches": []
+    },
+    "method": {
+      "sha256": "e985fd20829b1622dd2c749c5cf5243ece0c14bc1ea5de024d5ba79172f23b1d",
+      "count": 15,
+      "mismatches": []
+    },
+    "history": {
+      "sha256": "238192500959b4514fca927c59e228b4973ffc4ed926a3ebe62ae6c543db7647",
+      "count": 311,
+      "mismatches": []
+    },
+    "history_models": {
+      "sha256": "278186d80c076ffc43c6b0b8bfd40ad0e299fb59214ddc192c873f0564a67885",
+      "count": 96,
+      "mismatches": []
+    },
+    "recent": {
+      "sha256": "957b5459513875e57a1bbba183bb8d52f2124da86eb16588b3834c2082ae01cb",
+      "count": 674,
+      "mismatches": []
+    },
+    "recent_models": {
+      "sha256": "d57bc5fc1e28249db1fcb47cbbf0d3aac4eb11dd62345a443c90931d31826180",
+      "count": 58,
+      "mismatches": []
+    },
+    "validation": {
+      "sha256": "651f3cd9e8f018f35cd7799b7a77092ba83757fc68783d26ce9479c9dfd66de7",
+      "count": 62,
+      "mismatches": []
+    },
+    "evaluation": {
+      "sha256": "f228c03cc5373ff72948e66c8663ad4104935e53fec19d3297850419792f33e2",
+      "count": 8,
+      "mismatches": []
+    }
+  },
+  "unique_files": 1222,
+  "unique_bytes": 12662973589
+}

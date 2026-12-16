@@ -1,0 +1,44 @@
+{
+  "checked_at": "2026-12-15T11:09:55.541052+00:00",
+  "bybit_url": "https://public.bybit.com/kline_for_metatrader4/",
+  "bybit_sha256": "03ec5413d7730e3a6756a0bdc5378950138b6a99a79e23af89ddb06b236f25a0",
+  "bybit_archive_symbols": [
+    "ADAUSDT",
+    "APEUSDT",
+    "ATOMUSDT",
+    "AVAXUSDT",
+    "AXSUSDT",
+    "BITUSDT",
+    "BNBUSDT",
+    "BTCUSDT",
+    "ETCUSDT",
+    "ETHUSDT",
+    "FILUSDT",
+    "FTMUSDT",
+    "GMTUSDT",
+    "LINKUSDT",
+    "LTCUSDT",
+    "LUNA2USDT",
+    "MATICUSDT",
+    "NEARUSDT",
+    "SANDUSDT",
+    "SOLUSDT",
+    "TRBUSDT",
+    "UNFIUSDT",
+    "XRPUSDT"
+  ],
+  "FIGHT": {
+    "url": "https://www.okx.com/api/v5/market/history-candles?instId=FIGHT-USDT-SWAP&bar=5m&limit=300",
+    "code": "51001",
+    "message": "Instrument ID, Instrument ID code, or Spread ID doesn't exist.",
+    "rows": 0,
+    "sha256": "230e2c076484f09587d279fd86ac17dce541f4acec83ffd9d40e60daf729f491"
+  },
+  "BTC": {
+    "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT-SWAP&bar=5m&limit=300",
+    "code": "0",
+    "message": "",
+    "rows": 300,
+    "sha256": "609a82939cb28136afe4c053f1e40f578c941098d658b04826fac1a18a716ddc"
+  }
+}

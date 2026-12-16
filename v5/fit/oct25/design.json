@@ -1,0 +1,219 @@
+{
+  "fold": "oct25",
+  "source": "recent",
+  "window": "valid",
+  "first": 131616,
+  "last": 158112,
+  "split": 114336,
+  "last_label": 114048,
+  "training": 71761,
+  "incomplete": 288,
+  "cols": [
+    "amount",
+    "run",
+    "age_launch",
+    "body",
+    "wick",
+    "last_rate",
+    "fee_age",
+    "stage_0",
+    "stage_1",
+    "stage_2",
+    "stage_3",
+    "trend",
+    "resid",
+    "detrended_r1h",
+    "beta",
+    "r1",
+    "r3",
+    "r6",
+    "mkt6",
+    "ex6",
+    "r12",
+    "mkt12",
+    "ex12",
+    "r36",
+    "r72",
+    "mkt72",
+    "ex72",
+    "r144",
+    "r288",
+    "mkt288",
+    "ex288",
+    "depth",
+    "recent_high",
+    "low_age",
+    "prior_range",
+    "break_size",
+    "squeeze",
+    "span6",
+    "draw6",
+    "clv6",
+    "vol6",
+    "log_q6",
+    "eff6",
+    "span12",
+    "draw12",
+    "clv12",
+    "vol12",
+    "log_q12",
+    "eff12",
+    "span48",
+    "draw48",
+    "clv48",
+    "vol48",
+    "log_q48",
+    "eff48",
+    "span288",
+    "draw288",
+    "clv288",
+    "vol288",
+    "log_q288",
+    "eff288",
+    "burst3",
+    "burst12",
+    "burst48",
+    "vw_dev",
+    "semivol",
+    "in_run",
+    "rate_sum",
+    "rate_n",
+    "buy1",
+    "buy3",
+    "buy6",
+    "buy12",
+    "buy48",
+    "flow_shift",
+    "ticket",
+    "trade_burst",
+    "candle_phase_sin",
+    "candle_phase_cos",
+    "stage_4",
+    "up_run",
+    "persistence",
+    "activity",
+    "hhi",
+    "drift",
+    "absorb",
+    "pressure",
+    "ret_per_flow",
+    "size_grow",
+    "arrival",
+    "recovery",
+    "up_share"
+  ],
+  "models": {
+    "v": {
+      "n": 71761,
+      "positive": 4039
+    },
+    "d": {
+      "n": 4039,
+      "positive": 2790
+    },
+    "q": {
+      "n": 71761,
+      "positive": 2790
+    },
+    "u": {
+      "n": 2790,
+      "positive": 400
+    },
+    "l": {
+      "n": 1249,
+      "positive": 35
+    },
+    "s": {
+      "n": 2790,
+      "positive": 2746
+    },
+    "b": {
+      "n": 68971,
+      "positive": 5366
+    },
+    "rv": {
+      "n": 71761,
+      "positive": 3620
+    },
+    "rd": {
+      "n": 3620,
+      "positive": 2474
+    }
+  },
+  "thresholds": {
+    "Direct": {
+      "calibration": 12068,
+      "eligible": 12068,
+      "floor": null,
+      "cut": 0.11191590753417686
+    },
+    "Split": {
+      "calibration": 12068,
+      "eligible": 6034,
+      "floor": 0.04686696310558143,
+      "cut": 0.058947375629320245
+    },
+    "Early": {
+      "calibration": 5215,
+      "eligible": 2608,
+      "floor": 0.01907300357378792,
+      "cut": 0.03825537041244936
+    },
+    "Confirm": {
+      "calibration": 6853,
+      "eligible": 3427,
+      "floor": 0.08396747779036402,
+      "cut": 0.06524633101644707
+    },
+    "Probe": {
+      "calibration": 4422,
+      "eligible": 2211,
+      "floor": 0.021029469586022215,
+      "cut": 0.04004895954466288
+    },
+    "Press": {
+      "calibration": 793,
+      "eligible": 397,
+      "floor": 0.012169593019800291,
+      "cut": 0.013696334931511572
+    },
+    "Large": {
+      "calibration": 12068,
+      "eligible": 6034,
+      "floor": 0.04686696310558143,
+      "cut": 0.04017370035399129
+    },
+    "Upside": {
+      "calibration": 12068,
+      "eligible": 6034,
+      "floor": 0.04686696310558143,
+      "cut": 0.018446102702671073
+    },
+    "Survive": {
+      "calibration": 12068,
+      "eligible": 6034,
+      "floor": 0.04686696310558143,
+      "cut": 0.0005672197866940478
+    },
+    "Relative": {
+      "calibration": 12068,
+      "eligible": 6034,
+      "floor": 0.04187332514041808,
+      "cut": 0.05926364103893038
+    },
+    "Temporal": {
+      "calibration": 12068,
+      "eligible": 6034,
+      "floor": 0.03601853922009468,
+      "cut": 0.07898986339569092
+    },
+    "Mix": {
+      "calibration": 12068,
+      "eligible": 6034,
+      "floor": 0.04171290353417512,
+      "cut": 0.06602775817560404
+    }
+  },
+  "n_cal": 12068,
+  "n_predict": 23668
+}

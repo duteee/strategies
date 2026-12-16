@@ -1,0 +1,65 @@
+{
+  "prefix": {
+    "bars": 1441,
+    "events": 62,
+    "flags": {
+      "stage_0": 4,
+      "stage_1": 2,
+      "stage_2": 4,
+      "stage_3": 8,
+      "stage_4": 23,
+      "stage_5": 22
+    },
+    "scan_fields": 121,
+    "premium_fields": 14
+  },
+  "label_examples": [
+    {
+      "side": "L",
+      "gross": 0.0,
+      "tail": 0.0,
+      "hit": 0.0,
+      "debit": -0.002
+    },
+    {
+      "side": "L",
+      "gross": 0.149,
+      "tail": 0.0,
+      "hit": 1.0,
+      "debit": 0.14685100000000006
+    },
+    {
+      "side": "S",
+      "gross": 0.0,
+      "tail": 0.0,
+      "hit": 0.0,
+      "debit": -0.002
+    },
+    {
+      "side": "S",
+      "gross": 0.149,
+      "tail": 0.0,
+      "hit": 1.0,
+      "debit": 0.14714900000000006
+    }
+  ],
+  "cash": {
+    "orders": 960,
+    "deferred": 358,
+    "fee_exit": 114,
+    "price_exit": 103,
+    "checked_reverse": 480
+  },
+  "limits": {
+    "signals": 13,
+    "planned": 10,
+    "boundary": 1,
+    "reserved": 1,
+    "slots": 1
+  },
+  "gap": {
+    "short_gap_loss": -130.63,
+    "nominal": 100.0,
+    "carry": -0.3
+  }
+}

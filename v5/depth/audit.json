@@ -1,0 +1,60 @@
+{
+  "rows": 30321,
+  "ok": 21024,
+  "complete": 20548,
+  "age_s": [
+    60.0,
+    89.0,
+    120.0
+  ],
+  "with5": 20773,
+  "with15": 20788,
+  "case_rows": 80,
+  "case_ok": 80,
+  "s3_first": 158,
+  "verified_publisher": 113,
+  "raw_checks": 328,
+  "raw_files": 242,
+  "verified_clock_values": 500,
+  "overlap_v3": 2421,
+  "overlap_v3_raw": 2285,
+  "overlap_v3_present": 2182,
+  "screen": {
+    "available": 21898,
+    "ok": 21024,
+    "stale": 834,
+    "no_history": 40
+  },
+  "screen5": {
+    "available": 21866,
+    "ok": 20989,
+    "stale": 835,
+    "no_history": 42
+  },
+  "screen15": {
+    "available": 21888,
+    "ok": 21011,
+    "stale": 837,
+    "no_history": 40
+  },
+  "files": {
+    "v3": 1519,
+    "v5": 10210,
+    "index": 4073
+  },
+  "status": {
+    "ok": 11729,
+    "before_first": 3758,
+    "not_archived": 60,
+    "no_directory": 255
+  },
+  "features_sha256": "4019bd0824bb72a0909dc4fc27b5b87b648ff6407403368d8cea91a151f577f5",
+  "archives_bytes": 5049360733,
+  "raw_flat_example_days": 467,
+  "eligible_event_days": 11275,
+  "case_event_days": 15,
+  "median_snapshot_gap_seconds": 30.0,
+  "valid_before_clock": 32757689,
+  "structural_crosses": 312461,
+  "unsupported_history": 7698
+}

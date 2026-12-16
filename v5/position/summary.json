@@ -1,0 +1,38 @@
+{
+  "events": 30321,
+  "days": 15146,
+  "case_events": 80,
+  "case_usable": 80,
+  "statuses": {
+    "before_archive": 2283,
+    "empty_directory": 1,
+    "ok": 14720,
+    "404": 5
+  },
+  "observed": 25780,
+  "usable": 25753,
+  "total_columns": 47,
+  "missing_endpoints": {
+    "before_archive": 18075,
+    "empty_directory": 4,
+    "no_exact_timestamp": 57,
+    "zero_oi": 32,
+    "404": 42
+  },
+  "audit": {
+    "rows": 4237156,
+    "off_grid": 1507,
+    "wrong_symbol": 0,
+    "reordered": 9809,
+    "duplicates": 0,
+    "conflicts": 0,
+    "zero_oi": 973,
+    "bad_fields": 0,
+    "observed": 4235649,
+    "required": 121284,
+    "matched": 103106
+  },
+  "features_sha256": "bc759a61509bb021678bc86e830c7952c0b5fe329898e9e70682c6fc699ca729",
+  "peak_rss_bytes": 217329664,
+  "elapsed_seconds": 16.72
+}

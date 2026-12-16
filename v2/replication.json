@@ -1,0 +1,16 @@
+{
+  "panel_hashes": 1975,
+  "training": [
+    6,
+    6
+  ],
+  "selection": [
+    2,
+    2
+  ],
+  "evaluation": [
+    153,
+    153
+  ],
+  "evaluation_lock": "7a8da13f1f191291f4765c99d4fbd7dfc4909204f0a6ecbe1cb56254965d5441"
+}

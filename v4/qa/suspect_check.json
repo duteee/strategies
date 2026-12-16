@@ -1,0 +1,54 @@
+{
+  "suspect_slots": 404,
+  "symbols": 392,
+  "unique_clocks": 14,
+  "before_2024_07": 0,
+  "not_in_price_universe": 0,
+  "recent_checked": 404,
+  "recent_no_quote": 0,
+  "recent_still_has_rate": 0,
+  "recent_over_9h": [
+    {
+      "sym": "AIAUSDT",
+      "left": "2025-12-11 12:00",
+      "right": "2026-01-20 07:00",
+      "gap_hours": 955,
+      "active_5m_bars": 3
+    },
+    {
+      "sym": "ANTUSDT",
+      "left": "2024-07-19 00:00",
+      "right": "2026-11-17 16:00",
+      "gap_hours": 20440,
+      "active_5m_bars": 66
+    },
+    {
+      "sym": "LITUSDT",
+      "left": "2025-06-19 08:00",
+      "right": "2025-12-23 20:00",
+      "gap_hours": 4500,
+      "active_5m_bars": 30
+    },
+    {
+      "sym": "MDTUSDT",
+      "left": "2025-06-19 08:00",
+      "right": "2026-10-21 08:00",
+      "gap_hours": 11736,
+      "active_5m_bars": 0
+    },
+    {
+      "sym": "PUMPUSDT",
+      "left": "2025-06-19 08:00",
+      "right": "2025-07-10 08:00",
+      "gap_hours": 504,
+      "active_5m_bars": 6
+    },
+    {
+      "sym": "SLPUSDT",
+      "left": "2025-06-19 08:00",
+      "right": "2025-07-23 08:00",
+      "gap_hours": 816,
+      "active_5m_bars": 0
+    }
+  ]
+}

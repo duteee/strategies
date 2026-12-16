@@ -1,0 +1,13 @@
+tag,key,n,before,holding,late
+valid,CrossS,3149,3149,3147,0
+valid,WaitS,3149,0,0,3149
+valid,CrossL,3149,3149,3149,0
+valid,WaitL,3149,0,0,3149
+external,CrossS,3286,3286,3286,0
+external,WaitS,3285,0,0,3285
+external,CrossL,3286,3286,3284,0
+external,WaitL,3285,0,0,3285
+test,CrossS,6137,6137,6135,0
+test,WaitS,6137,0,0,6137
+test,CrossL,6137,6137,6135,0
+test,WaitL,6137,0,0,6137

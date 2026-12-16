@@ -1,0 +1,410 @@
+[
+  {
+    "family": "fade",
+    "spec": 0,
+    "hours": 12,
+    "key": "fade-0-12h"
+  },
+  {
+    "family": "fade",
+    "spec": 0,
+    "hours": 24,
+    "key": "fade-0-24h"
+  },
+  {
+    "family": "fade",
+    "spec": 0,
+    "hours": 48,
+    "key": "fade-0-48h"
+  },
+  {
+    "family": "fade",
+    "spec": 1,
+    "hours": 12,
+    "key": "fade-1-12h"
+  },
+  {
+    "family": "fade",
+    "spec": 1,
+    "hours": 24,
+    "key": "fade-1-24h"
+  },
+  {
+    "family": "fade",
+    "spec": 1,
+    "hours": 48,
+    "key": "fade-1-48h"
+  },
+  {
+    "family": "fade",
+    "spec": 2,
+    "hours": 12,
+    "key": "fade-2-12h"
+  },
+  {
+    "family": "fade",
+    "spec": 2,
+    "hours": 24,
+    "key": "fade-2-24h"
+  },
+  {
+    "family": "fade",
+    "spec": 2,
+    "hours": 48,
+    "key": "fade-2-48h"
+  },
+  {
+    "family": "fade",
+    "spec": 3,
+    "hours": 12,
+    "key": "fade-3-12h"
+  },
+  {
+    "family": "fade",
+    "spec": 3,
+    "hours": 24,
+    "key": "fade-3-24h"
+  },
+  {
+    "family": "fade",
+    "spec": 3,
+    "hours": 48,
+    "key": "fade-3-48h"
+  },
+  {
+    "family": "fracture",
+    "spec": 0,
+    "hours": 12,
+    "key": "fracture-0-12h"
+  },
+  {
+    "family": "fracture",
+    "spec": 0,
+    "hours": 24,
+    "key": "fracture-0-24h"
+  },
+  {
+    "family": "fracture",
+    "spec": 0,
+    "hours": 48,
+    "key": "fracture-0-48h"
+  },
+  {
+    "family": "fracture",
+    "spec": 1,
+    "hours": 12,
+    "key": "fracture-1-12h"
+  },
+  {
+    "family": "fracture",
+    "spec": 1,
+    "hours": 24,
+    "key": "fracture-1-24h"
+  },
+  {
+    "family": "fracture",
+    "spec": 1,
+    "hours": 48,
+    "key": "fracture-1-48h"
+  },
+  {
+    "family": "fracture",
+    "spec": 2,
+    "hours": 12,
+    "key": "fracture-2-12h"
+  },
+  {
+    "family": "fracture",
+    "spec": 2,
+    "hours": 24,
+    "key": "fracture-2-24h"
+  },
+  {
+    "family": "fracture",
+    "spec": 2,
+    "hours": 48,
+    "key": "fracture-2-48h"
+  },
+  {
+    "family": "fracture",
+    "spec": 3,
+    "hours": 12,
+    "key": "fracture-3-12h"
+  },
+  {
+    "family": "fracture",
+    "spec": 3,
+    "hours": 24,
+    "key": "fracture-3-24h"
+  },
+  {
+    "family": "fracture",
+    "spec": 3,
+    "hours": 48,
+    "key": "fracture-3-48h"
+  },
+  {
+    "family": "rebound",
+    "spec": 0,
+    "hours": 1,
+    "key": "rebound-0-1h"
+  },
+  {
+    "family": "rebound",
+    "spec": 0,
+    "hours": 4,
+    "key": "rebound-0-4h"
+  },
+  {
+    "family": "rebound",
+    "spec": 0,
+    "hours": 12,
+    "key": "rebound-0-12h"
+  },
+  {
+    "family": "rebound",
+    "spec": 1,
+    "hours": 1,
+    "key": "rebound-1-1h"
+  },
+  {
+    "family": "rebound",
+    "spec": 1,
+    "hours": 4,
+    "key": "rebound-1-4h"
+  },
+  {
+    "family": "rebound",
+    "spec": 1,
+    "hours": 12,
+    "key": "rebound-1-12h"
+  },
+  {
+    "family": "rebound",
+    "spec": 2,
+    "hours": 1,
+    "key": "rebound-2-1h"
+  },
+  {
+    "family": "rebound",
+    "spec": 2,
+    "hours": 4,
+    "key": "rebound-2-4h"
+  },
+  {
+    "family": "rebound",
+    "spec": 2,
+    "hours": 12,
+    "key": "rebound-2-12h"
+  },
+  {
+    "family": "rebound",
+    "spec": 3,
+    "hours": 1,
+    "key": "rebound-3-1h"
+  },
+  {
+    "family": "rebound",
+    "spec": 3,
+    "hours": 4,
+    "key": "rebound-3-4h"
+  },
+  {
+    "family": "rebound",
+    "spec": 3,
+    "hours": 12,
+    "key": "rebound-3-12h"
+  },
+  {
+    "family": "trend",
+    "spec": 0,
+    "hours": 2,
+    "key": "trend-0-2h"
+  },
+  {
+    "family": "trend",
+    "spec": 0,
+    "hours": 8,
+    "key": "trend-0-8h"
+  },
+  {
+    "family": "trend",
+    "spec": 0,
+    "hours": 24,
+    "key": "trend-0-24h"
+  },
+  {
+    "family": "trend",
+    "spec": 1,
+    "hours": 2,
+    "key": "trend-1-2h"
+  },
+  {
+    "family": "trend",
+    "spec": 1,
+    "hours": 8,
+    "key": "trend-1-8h"
+  },
+  {
+    "family": "trend",
+    "spec": 1,
+    "hours": 24,
+    "key": "trend-1-24h"
+  },
+  {
+    "family": "trend",
+    "spec": 2,
+    "hours": 2,
+    "key": "trend-2-2h"
+  },
+  {
+    "family": "trend",
+    "spec": 2,
+    "hours": 8,
+    "key": "trend-2-8h"
+  },
+  {
+    "family": "trend",
+    "spec": 2,
+    "hours": 24,
+    "key": "trend-2-24h"
+  },
+  {
+    "family": "trend",
+    "spec": 3,
+    "hours": 2,
+    "key": "trend-3-2h"
+  },
+  {
+    "family": "trend",
+    "spec": 3,
+    "hours": 8,
+    "key": "trend-3-8h"
+  },
+  {
+    "family": "trend",
+    "spec": 3,
+    "hours": 24,
+    "key": "trend-3-24h"
+  },
+  {
+    "family": "carry",
+    "spec": 0,
+    "hours": 4,
+    "key": "carry-0-4h"
+  },
+  {
+    "family": "carry",
+    "spec": 0,
+    "hours": 12,
+    "key": "carry-0-12h"
+  },
+  {
+    "family": "carry",
+    "spec": 0,
+    "hours": 24,
+    "key": "carry-0-24h"
+  },
+  {
+    "family": "carry",
+    "spec": 1,
+    "hours": 4,
+    "key": "carry-1-4h"
+  },
+  {
+    "family": "carry",
+    "spec": 1,
+    "hours": 12,
+    "key": "carry-1-12h"
+  },
+  {
+    "family": "carry",
+    "spec": 1,
+    "hours": 24,
+    "key": "carry-1-24h"
+  },
+  {
+    "family": "carry",
+    "spec": 2,
+    "hours": 4,
+    "key": "carry-2-4h"
+  },
+  {
+    "family": "carry",
+    "spec": 2,
+    "hours": 12,
+    "key": "carry-2-12h"
+  },
+  {
+    "family": "carry",
+    "spec": 2,
+    "hours": 24,
+    "key": "carry-2-24h"
+  },
+  {
+    "family": "carry",
+    "spec": 3,
+    "hours": 4,
+    "key": "carry-3-4h"
+  },
+  {
+    "family": "carry",
+    "spec": 3,
+    "hours": 12,
+    "key": "carry-3-12h"
+  },
+  {
+    "family": "carry",
+    "spec": 3,
+    "hours": 24,
+    "key": "carry-3-24h"
+  },
+  {
+    "family": "model",
+    "spec": 0,
+    "hours": 12,
+    "key": "model-0-12h"
+  },
+  {
+    "family": "model",
+    "spec": 0,
+    "hours": 24,
+    "key": "model-0-24h"
+  },
+  {
+    "family": "model",
+    "spec": 1,
+    "hours": 12,
+    "key": "model-1-12h"
+  },
+  {
+    "family": "model",
+    "spec": 1,
+    "hours": 24,
+    "key": "model-1-24h"
+  },
+  {
+    "family": "model",
+    "spec": 2,
+    "hours": 12,
+    "key": "model-2-12h"
+  },
+  {
+    "family": "model",
+    "spec": 2,
+    "hours": 24,
+    "key": "model-2-24h"
+  },
+  {
+    "family": "model",
+    "spec": 3,
+    "hours": 12,
+    "key": "model-3-12h"
+  },
+  {
+    "family": "model",
+    "spec": 3,
+    "hours": 24,
+    "key": "model-3-24h"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "history": {
+    "extra_archives": 1215,
+    "recovered": 244656,
+    "final_active_known": 59948484,
+    "final_missing": 2216,
+    "symbols": 302,
+    "requests": 6984,
+    "files": 6983,
+    "absent": 1,
+    "bytes": 1092649443,
+    "rows": 59890803,
+    "accepted": 59890803,
+    "active": 59950700,
+    "missing": 246872,
+    "active_known": 59703828,
+    "zero_active": 17398361,
+    "median_available": 0.998006709805429,
+    "proof_samples": 30
+  },
+  "recent": {
+    "extra_archives": 523,
+    "recovered": 149982,
+    "final_active_known": 113905026,
+    "final_missing": 518636,
+    "symbols": 667,
+    "requests": 20062,
+    "files": 20030,
+    "absent": 32,
+    "bytes": 1861504247,
+    "rows": 114348039,
+    "accepted": 114348039,
+    "active": 114423662,
+    "missing": 668618,
+    "active_known": 113755044,
+    "zero_active": 49960382,
+    "median_available": 0.9988837815002287,
+    "proof_samples": 130
+  }
+}

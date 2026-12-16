@@ -1,0 +1,37 @@
+{
+  "scope": "2021-01-01 through 2026-12-13 UTC, existing listed sources only",
+  "symbols_in_inventory": 703,
+  "totals": {
+    "files.zip": 20770,
+    "files.json": 585,
+    "duplicate_hour": 4,
+    "settlements": 2823523
+  },
+  "suspect_slots_up_to_9h": 404,
+  "types": {
+    "unchanged": 2779415,
+    "period_change": 639,
+    "api_no_declared_period": 42358,
+    "declared_long": 407,
+    "long_transition": 1
+  },
+  "gaps_hours": {
+    "1": 85387,
+    "2": 3669,
+    "3": 57,
+    "4": 1721702,
+    "5": 2,
+    "6": 5,
+    "7": 1,
+    "8": 1011988,
+    "504": 1,
+    "816": 1,
+    "955": 1,
+    "1632": 1,
+    "4500": 1,
+    "11736": 1,
+    "20016": 1,
+    "20440": 1,
+    "41536": 1
+  }
+}

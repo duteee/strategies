@@ -1,0 +1,83 @@
+{
+  "status": "passed",
+  "method": "numpy.loadtxt, UTC calendar, exact float32 with NaN locations",
+  "checks": [
+    "catalog",
+    "sha256_input",
+    "all_11_columns",
+    "sha256_output",
+    "monthly",
+    "details",
+    "quality"
+  ],
+  "published": 302,
+  "steps": 367776,
+  "columns": 11,
+  "checked_cells": 1221751872,
+  "excluded": [
+    "BTCDOMUSDT",
+    "CVXUSDT"
+  ],
+  "skipped": [],
+  "input_files": 14745,
+  "contract_months": 7220,
+  "totals": {
+    "has_price_archive": 7204,
+    "has_rate_archive": 7172,
+    "rows": 62030788,
+    "liquid": 59950700,
+    "zero_quote": 2080088,
+    "bar_gaps": 1797,
+    "funding_messages": 700921,
+    "funding_rates": 700921,
+    "rates_without_mark": 1977,
+    "duplicates_collapsed": 0,
+    "bad_vwap": 40,
+    "api_messages": 4216,
+    "api_marks": 0,
+    "daily_requests": 326,
+    "daily_archives": 321,
+    "daily_overlaps": 507,
+    "daily_filled": 91584,
+    "daily_unresolved": 1797,
+    "bad_taker": 0,
+    "zero_count_traded": 0
+  },
+  "missing_internal_intervals": 3,
+  "missing_internal_bars": 1797,
+  "unpriced_reasons": {
+    "after_last_bar": 1194,
+    "before_first_bar": 763,
+    "internal_gap": 20
+  },
+  "anomalous_bars": 40,
+  "bad_base_taker": 17,
+  "bad_quote_taker": 0,
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "workers": 4,
+  "source_hashes": {
+    "exclusions.py": "6b9692737146180f8287603dbf4bcc5939d57bbdb6a993d7c38fb0c5d609c126",
+    "catalog.csv": "2e25604fe6bc26f66bd62a8ecb0a32ab4838550c880a970027ec19a67a550693",
+    "manifest.csv": "a0d2cd13fb4ee882fedf6bbe0b6d0fb4a1b2c10fc56116259bed9b93c4f3d9a0",
+    "api_manifest.csv": "32e8273cfe120009312c01572dc4fa0844a6af840de47fa41fb4fe7dd53dc8bb",
+    "daily_manifest.csv": "494f62799d1ed8ec015c5e8761a5ba3b7feaded9c527ed4308089ba643e1235d"
+  },
+  "hashes": {
+    "build.py": "c615f58640066ba4f25ac519e05a1dcd1f4be5ac1b4bbf9817f2e80b16ac3865",
+    "verify.py": "bac11fb9835556a284e73b19a7dfb742be16e9b401307c2797f75349dbf2c75b",
+    "test_prices.py": "daa817a40e77f7a3fd692739becaa30f57207837e3f8031df9466fdc52479bd4",
+    "inputs.csv": "16bb64e0500b3f5a0ee53b53bde774fc3ab390cfa08940fe51b8b3f098f37933",
+    "quality.csv": "51a9be9885e8875d29f23c369e3a819d3d4747e05102c3c3d0c199f4eb010ac1",
+    "monthly.csv": "a8e673db14016d7e67281323b5f238d73388d5c52d690329fb9ddbc2dc4b482f",
+    "details.csv": "c4c1bc99daf38f14ec77a6b4622edff56fddc589ffbdb899294173282737ccd3",
+    "skipped.csv": "3fe7c4ec560bbb626d6c30782bd1143066c737cd450ea6881052e4e6a557d17d",
+    "annual.csv": "e3247bb967c28eb65285289c8f729fafce21efb99338ec906b338dca663ff9da",
+    "regression.csv": "da088bc30f9f97030d6693f096523c649a4af7a2862cc1e4447c66f5b684e5e9",
+    "missing_bars.csv": "e16f7906252fb3b05b2cb9acef522b91dcd5db8910cb3f2c01c10c07aae61e80",
+    "unpriced_funding.csv": "b363001f1eb1a7e3c00be2f6810d557000789c8615c06b35e3b57a113c1fce16",
+    "anomalies.csv": "f3932f2e8ad13acaa1d96fb6c7009d8905d490db387885dd97122ed2f443a4e9"
+  },
+  "peak_rss_bytes": 144715776,
+  "seconds": 71.56
+}

@@ -1,0 +1,95 @@
+{
+  "locks": {
+    "v2/design.sha256": {
+      "sha256": "bb066cd4be6e9cb38f20131ebfc576262d41ba7913f55a1921fd26c95b97f615",
+      "count": 17,
+      "mismatches": []
+    },
+    "v2/evaluation.sha256": {
+      "sha256": "7a8da13f1f191291f4765c99d4fbd7dfc4909204f0a6ecbe1cb56254965d5441",
+      "count": 21,
+      "mismatches": []
+    },
+    "v2/protocol.sha256": {
+      "sha256": "fb615ccaf84b49f18d8e707a00ea7322c9e2544328b5430ad775286fe3cc86b5",
+      "count": 1,
+      "mismatches": []
+    },
+    "v3/continuation.sha256": {
+      "sha256": "08f6b67c2190fa4a4c987b854f924b8f70d432baf37a7a16f87979fc49744e15",
+      "count": 1,
+      "mismatches": []
+    },
+    "v3/development.sha256": {
+      "sha256": "c6aab056884b8ed81e21f4cf454412b20c59919a491857164304714db833cb9c",
+      "count": 1392,
+      "mismatches": []
+    },
+    "v3/evaluation.sha256": {
+      "sha256": "ee78a23517d873cca94bf8c5a24fd79341e42a1d550731971be5e85d5e1db318",
+      "count": 722,
+      "mismatches": []
+    },
+    "v3/method.sha256": {
+      "sha256": "079b27f9e248e4d817372f18f9427cb88e8d8e6bedbebc6dae62a76270af14ef",
+      "count": 29,
+      "mismatches": []
+    },
+    "v3/pairs.sha256": {
+      "sha256": "b6d758485095686b52364f2f713a47e060f3b6d47e26847f5e455cd10257d1b3",
+      "count": 1,
+      "mismatches": []
+    },
+    "v3/protocol.sha256": {
+      "sha256": "680625d2f811c75bed85f772eeec994aafb55500da246391025872017b26f81a",
+      "count": 1,
+      "mismatches": []
+    },
+    "v3/release.sha256": {
+      "sha256": "087a938f5b5b4a399b925d6a19a7356b6139af3b0b70a5b9f751f3e482a87ef4",
+      "count": 614,
+      "mismatches": []
+    },
+    "v3/stability.sha256": {
+      "sha256": "ccd2baa398dd3f41b9b4d866c4366ab142b17982eb604e32823a3e5c631672a4",
+      "count": 1,
+      "mismatches": []
+    }
+  },
+  "price_panels": {
+    "init": {
+      "rows": 352,
+      "duplicated": 0,
+      "outside_manifest": [],
+      "digest_mismatch": [],
+      "unlocked": [],
+      "quality_locked": true
+    },
+    "train": {
+      "rows": 454,
+      "duplicated": 0,
+      "outside_manifest": [],
+      "digest_mismatch": [],
+      "unlocked": [],
+      "quality_locked": true
+    },
+    "valid": {
+      "rows": 563,
+      "duplicated": 0,
+      "outside_manifest": [],
+      "digest_mismatch": [],
+      "unlocked": [],
+      "quality_locked": true
+    },
+    "test": {
+      "rows": 606,
+      "duplicated": 0,
+      "outside_manifest": [],
+      "digest_mismatch": [],
+      "unlocked": [],
+      "quality_locked": true
+    }
+  },
+  "unique_files": 2763,
+  "unique_bytes": 7593563090
+}

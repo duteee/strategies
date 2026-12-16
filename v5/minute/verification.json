@@ -1,0 +1,30 @@
+{
+  "keys": 30321,
+  "key_order_exact": true,
+  "asof_exact": true,
+  "complete_recomputed": 30313,
+  "incomplete_masked": 8,
+  "v4_veto_windows_applied": 0,
+  "vendor_sha256_matches": 87,
+  "max_abs_errors": {
+    "m_imb1": 2.9797390777019928e-08,
+    "m_imb3": 2.9730951256468074e-08,
+    "m_imb5": 2.9651550326192933e-08,
+    "m_imb15": 2.9444168880843336e-08,
+    "m_imb_delta": 5.9322821766016887e-08,
+    "m_buy_share": 2.781550090258378e-08,
+    "m_buy_streak": 0.0,
+    "m_trade_rate": 4.7671877290156317e-07,
+    "m_ticket": 2.3841849117189895e-07,
+    "m_ticket_delta": 1.0116771509416367e-07,
+    "m_hhi": 2.9773126408727535e-08,
+    "m_tail_share": 2.9796731415565603e-08,
+    "m_tail_ret": 1.096572277425878e-08,
+    "m_absorb": 5.931828539473827e-08,
+    "m_tail_gap": 3.681464466609441e-09,
+    "m_tail_accel": 2.1048572884652117e-08,
+    "m_efficiency": 2.9801950129915156e-08,
+    "m_density_delta": 2.2756684003866212e-07
+  },
+  "features_sha256": "69edf0b13bde373c5c93c51e146f6ce24740b71e010f37390c3dcb80775cb20a"
+}

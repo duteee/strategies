@@ -1,0 +1,17 @@
+{
+  "first": 131616,
+  "end": 158112,
+  "split": 114336,
+  "expiry": 114021,
+  "rows": 53110,
+  "censored": 101,
+  "cal": 9363,
+  "version": "3.4.1",
+  "thresholds": {
+    "SpanS": 0.002,
+    "SwitchS": 0.0029111586045473836,
+    "SpanL": 0.002,
+    "SwitchL": 0.002621628378983588
+  },
+  "events": 23879
+}

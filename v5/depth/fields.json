@@ -1,0 +1,29 @@
+{
+  "keys": [
+    "sym",
+    "t"
+  ],
+  "audit": [
+    "d_asof",
+    "d_ok"
+  ],
+  "features": [
+    "d_bid1",
+    "d_ask1",
+    "d_imb1",
+    "d_imb5",
+    "d_bid_frac",
+    "d_ask_frac",
+    "d_slope",
+    "d_bid_chg5",
+    "d_ask_chg5",
+    "d_imb_chg5",
+    "d_bid_chg15",
+    "d_ask_chg15",
+    "d_imb_chg15"
+  ],
+  "min_age_ms": 60000,
+  "max_age_ms": 120000,
+  "history_ms": 120000,
+  "events_sha256": "5cf59e3f8c8fa2d7739aadfed90e04a004a23697bc530a99a45fafc09f38675c"
+}

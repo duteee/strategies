@@ -1,0 +1,18 @@
+{
+  "evaluation_hash": "ee78a23517d873cca94bf8c5a24fd79341e42a1d550731971be5e85d5e1db318",
+  "init_labels": 113292,
+  "train_labels": 218572,
+  "valid_labels": 432341,
+  "weights": {
+    "exact": 99,
+    "bytes": 99
+  },
+  "development_predictions": {
+    "exact": 4,
+    "bytes": 4
+  },
+  "evaluation": {
+    "exact": 232,
+    "bytes": 232
+  }
+}
